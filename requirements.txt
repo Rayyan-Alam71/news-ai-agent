@@ -1,0 +1,6 @@
+langchain
+langchain-openai
+agno
+langchain-community
+langchain-core
+dotenv
