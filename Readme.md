@@ -1,6 +1,7 @@
 # 🧠 Daily Global News Digest Agent
 
-This project is an AI-powered news summarizer that fetches global news (Geopolitics, Finance, Stock Markets, AI, etc.), analyzes relations between articles, summarizes them, and sends a structured HTML email digest.
+This project is an AI-powered multi-agent system built using the [AGNO Framework](https://github.com/code100x/agno). 
+It fetches the latest global news, analyzes relationships between articles, summarizes them into readable digests, and emails a beautifully formatted HTML newsletter.
 
 ---
 
